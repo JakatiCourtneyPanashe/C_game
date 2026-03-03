@@ -1,0 +1,27 @@
+﻿  main.cpp
+C:\Users\Admin\source\repos\shades_of_eternity\player.h(14,9): warning C4005: 'GROUND_LEVEL': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Admin\source\repos\shades_of_eternity\main.cpp(18,9):
+      see previous definition of 'GROUND_LEVEL'
+  
+C:\Users\Admin\source\repos\shades_of_eternity\level2.h(21,9): warning C4005: 'GROUND_LEVEL': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Admin\source\repos\shades_of_eternity\player.h(14,9):
+      see previous definition of 'GROUND_LEVEL'
+  
+C:\Users\Admin\source\repos\shades_of_eternity\level2.h(22,9): warning C4005: 'MAX_ENEMIES': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Admin\source\repos\shades_of_eternity\level1.h(17,9):
+      see previous definition of 'MAX_ENEMIES'
+  
+C:\Users\Admin\source\repos\shades_of_eternity\level3.h(17,9): warning C4005: 'MAX_ENEMIES': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Admin\source\repos\shades_of_eternity\level2.h(22,9):
+      see previous definition of 'MAX_ENEMIES'
+  
+C:\Users\Admin\source\repos\shades_of_eternity\CONSTANST.H(22,9): warning C4005: 'GROUND_LEVEL': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\Admin\source\repos\shades_of_eternity\level2.h(21,9):
+      see previous definition of 'GROUND_LEVEL'
+  
+  shades_of_eternity.vcxproj -> C:\Users\Admin\source\repos\shades_of_eternity\x64\Debug\shades_of_eternity.exe
